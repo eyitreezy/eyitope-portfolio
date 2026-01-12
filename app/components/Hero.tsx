@@ -38,7 +38,7 @@ export default function Hero() {
             VIEW PROJECTS
           </a>
           <Link
-            href="/"
+            href="/contact"
             className="px-8 py-4 bg-transparent border-2 border-white/20 text-white rounded-lg font-semibold hover:border-white/40 hover:bg-white/5 transition-colors"
           >
             Contact Me

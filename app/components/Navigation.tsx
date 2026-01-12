@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 export default function Navigation() {
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const isPortfolio = pathname === "/portfolio";
+  const isContact = pathname === "/contact";
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
@@ -17,8 +17,8 @@ export default function Navigation() {
         </Link>
         <div className="flex items-center gap-6">
           <Link 
-            href="/portfolio" 
-            className={isPortfolio 
+            href="/" 
+            className={isHome 
               ? "px-4 py-2 bg-white text-black rounded-lg hover:bg-white/90 transition-colors font-medium" 
               : "text-white/80 hover:text-white transition-colors"
             }
@@ -26,8 +26,8 @@ export default function Navigation() {
             Portfolio
           </Link>
           <Link 
-            href="/" 
-            className={isHome 
+            href="/contact" 
+            className={isContact 
               ? "px-4 py-2 bg-white text-black rounded-lg hover:bg-white/90 transition-colors font-medium" 
               : "text-white/80 hover:text-white transition-colors"
             }
